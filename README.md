@@ -20,6 +20,20 @@ I design and build software systems that connect **AI models, autonomous agents,
 
 I also bring **8+ years of hands-on power electronics and UPS engineering**, combining software problem-solving with practical experience in testing, diagnostics and systems reliability.
 
+## Start here — featured projects
+
+| Project | What to explore | Status |
+| --- | --- | --- |
+| **[Engineering OS](https://github.com/shayan1019/engineering-os)** | AI agent control plane, skill routing, permissions and evidence-based QA · [Downloads](https://github.com/shayan1019/engineering-os/releases) · [NEXUS concept](https://github.com/shayan1019/engineering-os#eos-nexus--mission-control-concept) | Open source |
+| **[ZipForge](https://github.com/shayan1019/zipforge)** | Cross-platform archive manager · [Downloads](https://github.com/shayan1019/zipforge/releases) | Open source |
+| **[BigHeroAI](https://github.com/shayan1019/bigheroai-showcase)** | Python/MT5 decision platform and ML architecture | Case study |
+| **[AURA](https://github.com/shayan1019/aura-showcase)** | Local GGUF coding-agent terminal | Case study |
+| **[RiskPulse](https://github.com/shayan1019/riskpulse-news-bot)** | Async financial-news pipeline and localized alerts | Case study |
+| **[Infrastructure Automation](https://github.com/shayan1019/vpn-infrastructure-automation)** | Python/SSH operations and resilience | Case study |
+| **[Static Regulator Calculator](https://github.com/shayan1019/static-regulator-engineering-showcase)** | Power-electronics engineering software | Case study |
+
+Explore the open-source projects first if you want to install or contribute. The showcases are intentionally documentation-only.
+
 ### Selected engineering projects
 
 #### [Engineering OS (EOS)](https://github.com/shayan1019/engineering-os) — AI agent orchestration & engineering control plane
@@ -27,7 +41,7 @@ I also bring **8+ years of hands-on power electronics and UPS engineering**, com
 
 - Built a project-aware control plane for AI-assisted development: deterministic task/skill routing, **nine bounded specialist roles**, permissions and evidence-backed quality gates.
 - Implemented verification, artifact promotion, tamper checks, snapshot/rollback workflows and release validation. Designed to make agent actions traceable instead of relying only on prompts.
-- **Status:** open-source alpha; core verification and supported-host integration are documented. Not represented as production-ready.
+- **Status:** open source; release-specific verification and limitations are documented. Not represented as production-ready.
 
 #### [BigHeroAI](https://github.com/shayan1019/bigheroai-showcase) — AI decision platform, trading infrastructure & observability
 **Python · FastAPI · Pydantic · PyTorch · Flask · MQL5 · PostgreSQL · Docker · pytest**
@@ -53,7 +67,7 @@ I also bring **8+ years of hands-on power electronics and UPS engineering**, com
 - **[RiskPulse](https://github.com/shayan1019/riskpulse-news-bot)** — asynchronous financial-news ingestion, normalization, classification, deduplication and multilingual Telegram alerts with reproducible replay tests.
 - **[Infrastructure Automation](https://github.com/shayan1019/vpn-infrastructure-automation)** — Python-based remote Linux/service automation via SSH, systemd, provider APIs, health checks and controlled recovery/rollback.
 - **[Static Regulator Engineering Calculator](https://github.com/shayan1019/static-regulator-engineering-showcase)** — Flask/Python desktop-packaged calculations for single-/three-phase regulator design, winding/taps, busbars and protection components.
-- **[TradingView Indicators](https://github.com/shayan1019/tradingview-pine-indicators)** — Pine Script signal visualization, risk overlays, status panels and alerts.
+- **TradingView Indicators (private project)** — Pine Script signal visualization, risk overlays, status panels and alerts.
 
 ### Technical focus
 
